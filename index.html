@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <div class="container">
+        <h1>To-Do List</h1>
+        <form id="todo_form">
+            <input type="text" id="todo_input" placeholder="Tambahkan tugas baru..." required> 
+            <input type="date" id="date_input" required> 
+            <button type="submit">Add</button> 
+        </form>
+
+        <!-- input filter -->
+        <input type="text" id="filter_input" placeholder="Cari tugas...">
+        
+        <!-- tempat menampilkan daftar tugas -->
+        <ul id="todo_list"></ul> 
+    </div> 
+</body>
+    <script src="js/main.js"></script>
+</html>
